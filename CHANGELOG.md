@@ -1,3 +1,16 @@
+## [1.44.0](https://github.com/wmfs/tymly-rest-client-plugin/compare/v1.43.0...v1.44.0) (2026-12-10)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#420](https://github.com/wmfs/tymly-rest-client-plugin/issues/420)) ([f006eaa](https://github.com/wmfs/tymly-rest-client-plugin/commit/f006eaa2547f4c390017d271f9f289f3377248fa))
+* **deps-dev:** update dependency semantic-release to v26 ([#421](https://github.com/wmfs/tymly-rest-client-plugin/issues/421)) ([5e97ff2](https://github.com/wmfs/tymly-rest-client-plugin/commit/5e97ff2cabb7fffe0b02a180d0d2b38af1311f67))
+* **deps:** update dependency axios to v1.22.0 ([#419](https://github.com/wmfs/tymly-rest-client-plugin/issues/419)) ([465edf6](https://github.com/wmfs/tymly-rest-client-plugin/commit/465edf6d19ed3d2f3a8d9f852af246e3df6f5183))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([8053acb](https://github.com/wmfs/tymly-rest-client-plugin/commit/8053acbc4d5956d3d85acaa9e619271ccbe194ac))
+* use wmfs/tymly-ci@1 [sc-34622] ([#418](https://github.com/wmfs/tymly-rest-client-plugin/issues/418)) ([a195e71](https://github.com/wmfs/tymly-rest-client-plugin/commit/a195e7142a4d0d6c205865eb6d44b401166cd874))
+
 ## [1.43.0](https://github.com/wmfs/tymly-rest-client-plugin/compare/v1.42.0...v1.43.0) (2026-11-16)
 
 ### Build system dependencies :hammer:
